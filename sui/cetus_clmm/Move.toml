@@ -3,7 +3,7 @@ name = "CetusClmm"
 version = "1.2.0"
 
 [dependencies]
-MoveSTL = { git = "https://github.com/CetusProtocol/move-stl.git", rev = "mainnet-v1.3.0", override = true }
+MoveSTL = { local = "../move_stl", override = true }
 IntegerMate = { git = "https://github.com/CetusProtocol/integer-mate.git", rev = "mainnet-v1.3.0", override = true }
 
 [addresses]
